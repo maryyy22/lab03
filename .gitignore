@@ -1,0 +1,6 @@
+# Node modules (npm/yarn packages)
+node_modules
+
+# Build output
+/build
+/dist
